@@ -32,5 +32,22 @@
       "github": 6
     },
     "errors": {}
+  },
+  {
+    "scan_time": "2026-11-30T17:54:31Z",
+    "since_days": 7,
+    "sources_scanned": [
+      "arxiv",
+      "github",
+      "hf"
+    ],
+    "total_discovered": 112,
+    "total_new": 112,
+    "per_source_counts": {
+      "huggingface": 16,
+      "arxiv": 81,
+      "github": 15
+    },
+    "errors": {}
   }
 ]
