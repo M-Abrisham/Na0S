@@ -1,6 +1,6 @@
 {
-  "total_new": 123,
-  "timestamp": "2026-12-21T14:03:24.643000+00:00",
+  "total_new": 40478,
+  "timestamp": "2026-12-21T22:21:50.156288+00:00",
   "sources": [
     "twitter",
     "datasets",
@@ -8,7 +8,7 @@
   ],
   "records_per_source": {
     "twitter": 0,
-    "datasets": 251,
+    "datasets": 86827,
     "reddit": 0
   }
 }
