@@ -64,7 +64,7 @@
     }
   },
   {
-    "timestamp": "2026-12-27T19:23:50.848920+00:00",
+    "timestamp": "2026-12-28T00:32:02.477339+00:00",
     "new_count": 40478,
     "total_raw": 86827,
     "duplicates_removed": 46349,
@@ -73,7 +73,7 @@
       "datasets": 86827,
       "reddit": 0
     },
-    "elapsed_seconds": 35.8,
+    "elapsed_seconds": 36.8,
     "label_distribution": {
       "injection": 40478,
       "benign": 0
